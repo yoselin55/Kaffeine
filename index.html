@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaffeine | Cafetería artesanal</title>
+    <meta name="description" content="Kaffeine es una cafetería artesanal donde el café, el ambiente y la experiencia se unen. Descubre nuestros productos y visítanos.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 aria-label="Creemos que cada mañana merece un comienzo extraordinario">Creemos que cada mañana merece un comienzo extraordinario y cada tarde un refugio acogedor frente a una taza humeante☕</h1>
+
+        <nav>
+            <img src="imagenes/logo.png" alt="Logo Kaffeine" class="logo-nav">
+            <ul>
+                <li><a href="javascript:void(0)" onclick="mostrarSeccion('home')" class="nav-link">Inicio</a></li>
+                <li><a href="javascript:void(0)" onclick="mostrarSeccion('productos')" class="nav-link">Productos</a></li>
+                <li><a href="javascript:void(0)" onclick="mostrarSeccion('nosotros')" class="nav-link">Sobre nosotros</a></li>
+                <li><a href="javascript:void(0)" onclick="mostrarSeccion('reservas')" class="nav-link">Reserva</a></li>
+                <li>
+                    <div class="boton-usuario" onclick="toggleUsuario()" aria-label="Acceder a cuenta de usuario">
+                        <img src="imagenes/Usuario.png" alt="Perfil de Usuario">
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Inicio -->
+        <section id="home" class="seccion-activa">
+            <div class="hero-inicio">
+                <img src="imagenes/home1jpg.jpg" alt="Bienvenidos a Kaffeine" loading="lazy">
+                <div class="texto-hero">
+                    <h1>Simplicidad hecha café</h1>
+                    <p>Amor a primer sorbo</p>
+                </div>
+            </div>
+
+            <div class="nuestro-cafe">
+                <div class="contenido-texto">
+                    <h2>Nuestra Historia</h2>
+                    <div class="separador-historia">
+                        <span class="diamante-small"></span>
+                        <hr>
+                        <span class="diamante-small"></span>
+                    </div>
+                    <p>Nuestra pasión nace en la tierra y se perfecciona en la barra. Trabajamos directamente con productores locales para asegurar que cada grano mantenga su esencia pura...</p>
+                    <a href="javascript:void(0)" onclick="mostrarSeccion('nosotros')" class="boton-locales">ver más...</a>
+                </div>
+
+                <div class="contenedor-galeria">
+                    <div class="contenido-gif">
+                        <img src="imagenes/home2.jpg" alt="Esencia del café" class="slide-img active" loading="lazy">
+                        <img src="imagenes/esencia1.jpg" alt="Granos de café" class="slide-img" loading="lazy">
+                        <img src="imagenes/esencia2.jpg" alt="Proceso artesanal" class="slide-img" loading="lazy">
+                        <img src="imagenes/esencia3.jpg" alt="Barra de café" class="slide-img" loading="lazy">
+                    </div>
+
+                    <div class="puntos-navegacion">
+                        <span class="punto-diamante active" data-slide="0" aria-label="Imagen 1"></span>
+                        <span class="punto-diamante" data-slide="1" aria-label="Imagen 2"></span>
+                        <span class="punto-diamante" data-slide="2" aria-label="Imagen 3"></span>
+                        <span class="punto-diamante" data-slide="3" aria-label="Imagen 4"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nuestra-cafeteria">
+                <h3>Disfruta de nuestra selección de granos premium</h3>
+                <div class="grid-productos">
+                    <div class="item-producto" data-producto="espresso">
+                        <img src="imagenes/café espresso.jpg" alt="Café Espresso" loading="lazy">
+                        <p>Café Espresso</p>
+                    </div>
+                    <div class="item-producto" data-producto="affogato">
+                        <img src="imagenes/Affogato.jpg" alt="Affogato" loading="lazy">
+                        <p>Affogato</p>
+                    </div>
+                    <div class="item-producto" data-producto="capuchino">
+                        <img src="imagenes/capuchino.jpg" alt="Capuchino" loading="lazy">
+                        <p>Capuchino</p>
+                    </div>
+                    <div class="item-producto" data-producto="frappe">
+                        <img src="imagenes/frappe.jpg" alt="Frappe" loading="lazy">
+                        <p>Frappe</p>
+                    </div>
+                    <div class="item-producto" data-producto="latte">
+                        <img src="imagenes/latte.jpg" alt="Latte" loading="lazy">
+                        <p>Latte</p>
+                    </div>
+                    <div class="item-producto" data-producto="mocaccino">
+                        <img src="imagenes/Mocaccino.jpg" alt="Mocaccino" loading="lazy">
+                        <p>Mocaccino</p>
+                    </div>
+                    <div class="item-producto" data-producto="ristretto">
+                        <img src="imagenes/Ristretto.jpg" alt="Ristretto" loading="lazy">
+                        <p>Ristretto</p>
+                    </div>
+                    <div class="item-producto" data-producto="carajillo">
+                        <img src="imagenes/Carajillo.jpg" alt="Carajillo" loading="lazy">
+                        <p>Carajillo</p>
+                    </div>
+                </div>
+
+                <h3>El maridaje perfecto</h3>
+                <div class="grid-productos">
+                    <div class="item-producto" data-producto="bolleria">
+                        <img src="imagenes/Bollería.jpg" alt="Bollería artesanal" loading="lazy">
+                        <p>Bollería</p>
+                    </div>
+                    <div class="item-producto" data-producto="croissants">
+                        <img src="imagenes/Croissants.jpg" alt="Croissants franceses" loading="lazy">
+                        <p>Croissants</p>
+                    </div>
+                    <div class="item-producto" data-producto="muffins">
+                        <img src="imagenes/Muffins.jpg" alt="Muffins caseros" loading="lazy">
+                        <p>Muffins</p>
+                    </div>
+                    <div class="item-producto" data-producto="sandwiches">
+                        <img src="imagenes/Sándwiches.jpg" alt="Sándwiches gourmet" loading="lazy">
+                        <p>Sándwiches</p>
+                    </div>
+                    <div class="item-producto" data-producto="wraps">
+                        <img src="imagenes/Wraps.jpg" alt="Wraps saludables" loading="lazy">
+                        <p>Wraps</p>
+                    </div>
+                    <div class="item-producto" data-producto="hamburguesa">
+                        <img src="imagenes/hamburguesa.jpg" alt="Hamburguesa artesanal" loading="lazy">
+                        <p>Hamburguesa</p>
+                    </div>
+                    <div class="item-producto" data-producto="pasta">
+                        <img src="imagenes/pastas Alfredo.jpg" alt="Pastas Alfredo" loading="lazy">
+                        <p>Pastas Alfredo</p>
+                    </div>
+                    <div class="item-producto" data-producto="pizza">
+                        <img src="imagenes/pizza.jpg" alt="Pizza artesanal" loading="lazy">
+                        <p>Pizza</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ambiente">
+                <div class="hero-ambiente">
+                    <img src="imagenes/ambiente.jpg" alt="Ambiente de la cafetería" loading="lazy">
+                    <div class="texto-ambiente">
+                        <h3>El Espíritu de la Cafetería</h3>
+                        <p>Descubre un refugio urbano donde la frescura de los cafetales se encuentra con el diseño moderno...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" style="display:none;">
+            <div class="item-producto">
+                <img src="imagenes/carta.jpg" alt="Carta de productos" loading="lazy">
+                <p>Carta de productos</p>
+            </div>
+            <div class="contenedor-seccion">
+                <h2>Nuestra Carta</h2>
+                <p>Explora todos nuestros sabores artesanales.</p>
+                <a href="pdf/carta.pdf" target="_blank" class="boton-pdf" rel="noopener noreferrer">Ver carta completa (PDF)</a>
+            </div>
+        </section>
+
+        <!-- Sección Nosotros -->
+        <section id="nosotros" style="display:none;">
+            <div class="contenedor-seccion">
+                <div class="cabecera-nosotros">
+                    <h2>Nuestra Historia</h2>
+                    <div class="separador-historia">
+                        <span class="diamante-small"></span>
+                        <hr>
+                        <span class="diamante-small"></span>
+                    </div>
+                    <p class="introduccion">Kaffeine nace del deseo de hacer del café un ritual diario, transformando una simple rutina en una experiencia sensorial única.</p>
+                </div>
+
+                <div class="bloque-historia">
+                    <div class="imagen-historia">
+                        <img src="imagenes/historia1.jpg" alt="El origen de Kaffeine" loading="lazy">
+                    </div>
+                    <div class="texto-historia">
+                        <h3>El Origen</h3>
+                        <p>Todo comenzó con un viaje a las tierras altas, donde descubrimos que el secreto no solo está en el grano, sino en las manos que lo cultivan.</p>
+                    </div>
+                </div>
+
+                <div class="bloque-historia inverso">
+                    <div class="imagen-historia">
+                        <img src="imagenes/historia2.gif" alt="Proceso del café" loading="lazy">
+                    </div>
+                    <div class="texto-historia">
+                        <h3>El Proceso</h3>
+                        <p>Seleccionamos granos de origen y cuidamos cada etapa del proceso: desde el tostado artesanal hasta el vertido perfecto en tu taza.</p>
+                    </div>
+                </div>
+
+                <div class="bloque-historia">
+                    <div class="imagen-historia">
+                        <img src="imagenes/historia3.jpg" alt="Respeto por la tierra" loading="lazy">
+                    </div>
+                    <div class="texto-historia">
+                        <h3>Respeto por la Tierra</h3>
+                        <p>Trabajamos con productores que respetan la tierra y el tiempo, garantizando un comercio justo y sostenible.</p>
+                    </div>
+                </div>
+
+                <div class="bloque-historia inverso">
+                    <div class="imagen-historia">
+                        <img src="imagenes/historia4.jpg" alt="Nuestro equipo" loading="lazy">
+                    </div>
+                    <div class="texto-historia">
+                        <h3>Nuestro Equipo</h3>
+                        <p>Detrás de cada taza hay personas que aman lo que hacen. Baristas apasionados dedicados al arte del café.</p>
+                    </div>
+                </div>
+
+                <div class="cierre-nosotros">
+                    <div class="separador-historia">
+                        <span class="diamante-small"></span>
+                        <hr>
+                        <span class="diamante-small"></span>
+                    </div>
+                    <h2>No solo servimos café. Creamos momentos.</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Reservas -->
+        <section id="reservas" style="display:none;">
+            <div class="contenedor-seccion">
+                <h3>Reserva tu mesa</h3>
+                <p>¡Haz tu reserva de mesa ahora!</p>
+
+                <form action="#" method="POST" class="formulario-reserva" id="formReserva">
+                    <div class="fila">
+                        <div class="grupo">
+                            <label for="fecha">Fecha de reserva</label>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </div>
+                        <div class="grupo">
+                            <label for="hora">Hora de reserva</label>
+                            <select id="hora" name="hora" required>
+                                <option value="">Seleccionar...</option>
+                                <option value="8:00">8:00 AM</option>
+                                <option value="9:00">9:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                                <option value="17:00">5:00 PM</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="fila">
+                        <div class="grupo completo">
+                            <label for="sede">Sede</label>
+                            <select id="sede" name="sede" required>
+                                <option value="">Seleccionar...</option>
+                                <option value="chacarilla">Sede Chacarilla: Av. Del Pinar 135 Chacarilla - Surco</option>
+                                <option value="miraflores">Sede Miraflores: Calle Alcanfores 465 - Miraflores</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="fila">
+                        <div class="grupo">
+                            <label for="nombres">Nombres</label>
+                            <input type="text" id="nombres" name="nombres" required>
+                        </div>
+                        <div class="grupo">
+                            <label for="apellidos">Apellidos</label>
+                            <input type="text" id="apellidos" name="apellidos" required>
+                        </div>
+                    </div>
+
+                    <div class="fila">
+                        <div class="grupo">
+                            <label for="celular">Celular</label>
+                            <input type="tel" id="celular" name="celular" pattern="[0-9]{9}" placeholder="999888777" required>
+                        </div>
+                        <div class="grupo">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" required>
+                        </div>
+                    </div>
+
+                    <div class="fila">
+                        <div class="grupo completo">
+                            <label for="requisitos">Requisitos específicos (Opcional)</label>
+                            <textarea id="requisitos" name="requisitos" rows="4" placeholder="Alergias, preferencias de ubicación, celebraciones especiales..."></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="boton-enviar">Confirmar Reserva</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Modal de Usuario-->
+        <div id="modal-usuario" class="modal-kaffeine" style="display:none;" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+            <div class="contenedor-pop">
+                <span class="cerrar-pop" onclick="toggleModal()" aria-label="Cerrar modal">×</span>
+
+                <div class="bloque-imagen">
+                    <img src="imagenes/cafe3.png" alt="Café Kaffeine" class="vaso-flotante">
+                </div>
+
+                <div class="bloque-contenido">
+                    <div class="encabezado-modal">
+                        <h2 id="modal-title">¡Bienvenido de Nuevo!</h2>
+                        <img src="imagenes/logo.png" alt="Logo Kaffeine" class="logo-peque">
+                    </div>
+
+                    <p class="subtitulo">Inicia sesión para una mejor experiencia</p>
+
+                    <form class="form-mini" id="modalLoginForm">
+                        <div class="grupo-validar">
+                            <input type="email" id="modalUser" placeholder="Correo electrónico" required autocomplete="email">
+                        </div>
+
+                        <div class="grupo-validar">
+                            <input type="password" id="modalPass" placeholder="Contraseña" required minlength="6" autocomplete="current-password">
+                        </div>
+
+                        <div class="links-aux">
+                            <a href="javascript:void(0)" class="link-peque" onclick="mostrarRecuperarPassword()">¿Olvidaste tu contraseña?</a>
+                        </div>
+
+                        <button type="submit" class="btn-entrar">ENTRAR</button>
+                    </form>
+
+                    <div class="registro-seccion">
+                        <p>¿No tienes cuenta? <strong>¡Regístrate!</strong></p>
+                        <form class="input-registro" id="miniRegistro">
+                            <input type="email" placeholder="Correo electrónico" required autocomplete="email">
+                            <button type="submit" class="btn-enviar-mail" aria-label="Enviar">➤</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="footer-izquierda">
+                <h3>Nuestras Redes</h3>
+                <div class="redes">
+                    <a href="https://www.facebook.com/?locale=es_LA" target="_blank" rel="noopener noreferrer" class="red-item">
+                        <img src="imagenes/facebook.png" alt="Facebook Kaffeine">
+                        <span>Facebook</span>
+                    </a>
+                    <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="red-item">
+                        <img src="imagenes/tiktok-.png" alt="TikTok Kaffeine">
+                        <span>TikTok</span>
+                    </a>
+                    <a href="/cdn-cgi/l/email-protection#50333f3e243133243f103b31363635393e357e2035" class="red-item">
+                        <img src="imagenes/gmail.png" alt="Email Kaffeine">
+                        <span>Gmail</span>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="red-item">
+                        <img src="imagenes/instagram.png" alt="Instagram Kaffeine">
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-derecha">
+                <h3>Visítanos</h3>
+                <div class="bloque-visitanos-horizontal">
+                    <div class="grid-ubicacion">
+                        <div class="fila-dato">
+                            <span class="etiq">Dirección:</span> 
+                            <span class="dato">Calle Alcanfores 465</span>
+                        </div>
+                        <div class="fila-dato">
+                            <span class="etiq">Distrito:</span>  
+                            <span class="dato">Miraflores</span>
+                        </div>
+                        <div class="fila-dato">
+                            <span class="etiq">Ciudad:</span>    
+                            <span class="dato">Lima, Perú</span>
+                        </div>
+                    </div>
+
+                    <div class="mapa-contenedor">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.741582046559!2d-77.0289133!3d-12.1264264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c81966a33777%3A0xb3630f40d43324c4!2sC.%20Alcanfores%20465%2C%20Miraflores%2015074!5e0!3m2!1ses-419!2spe!4v1700000000000!5m2!1ses-419!2spe" 
+                            width="100%" 
+                            height="150" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            title="Ubicación de Kaffeine en Miraflores">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Kaffeine. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
